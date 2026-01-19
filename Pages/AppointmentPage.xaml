@@ -49,9 +49,6 @@
                         <TextBox x:Name="TextBoxDiagnosis">
                             <TextBox.Text>
                                 <Binding Path="Diagnosis" UpdateSourceTrigger="PropertyChanged">
-                                    <Binding.ValidationRules>
-                                        <validators:StringValidation/>
-                                    </Binding.ValidationRules>
                                 </Binding>
                             </TextBox.Text>
                         </TextBox>

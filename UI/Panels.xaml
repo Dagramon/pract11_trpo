@@ -1,9 +1,10 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <Style TargetType="Window">
+    <Style TargetType="Window"
+           BasedOn="{StaticResource MaterialDesignWindow}">
         <Setter Property="Height" Value="700"/>
         <Setter Property="Width" Value="500"/>
-        <Setter Property="Background" Value="{DynamicResource Background}"/>
+        <Setter Property="Background" Value="{DynamicResource WindowBackground}"/>
         <Setter Property="Foreground" Value="{DynamicResource Foreground}"/>
     </Style>
 
@@ -19,6 +20,7 @@
     <Style TargetType="Frame">
         <Setter Property="NavigationUIVisibility" Value="Hidden"/>
         <Setter Property="VerticalAlignment" Value="Top"/>
+        <Setter Property="Background" Value="{DynamicResource Background}"/>
     </Style>
 
     <Style TargetType="StackPanel"
@@ -27,17 +29,20 @@
         <Setter Property="Background" Value="Gray"/>
         <Setter Property="Height" Value="50"/>
         <Setter Property="Orientation" Value="Horizontal"/>
+        <Setter Property="Background" Value="{DynamicResource Background}"/>
     </Style>
 
     <Style TargetType="StackPanel"
        x:Key="InfoPanelItem">
         <Setter Property="VerticalAlignment" Value="Center"/>
         <Setter Property="Orientation" Value="Horizontal"/>
+        <Setter Property="Background" Value="{DynamicResource Background}"/>
     </Style>
 
     <Style TargetType="StackPanel"
        x:Key="HorizontalPanel">
         <Setter Property="Orientation" Value="Horizontal"/>
+        <Setter Property="Background" Value="{DynamicResource Background}"/>
     </Style>
 
     <Style TargetType="StackPanel"
@@ -46,6 +51,7 @@
         <Setter Property="Orientation" Value="Vertical"/>
         <Setter Property="VerticalAlignment" Value="Center"/>
         <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="Background" Value="{DynamicResource Background}"/>
     </Style>
 
 </ResourceDictionary>
